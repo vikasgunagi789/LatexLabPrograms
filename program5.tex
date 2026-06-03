@@ -1,0 +1,23 @@
+\documentclass{article}
+\usepackage{multirow}
+\begin{document}
+\centering
+\textbf{Student Marks Table}
+\vspace{0.5in}
+\begin{table}[h]
+\centering
+\begin{tabular}{|c|c|c|c|c|c|}
+\hline
+\multirow{2}{*}{\textbf{Sl. No.}} & \multirow{2}{*}{\textbf{USN}} & \multirow{2}{*}{\textbf{Student Name}} & \multicolumn{3}{c|}{\textbf{Marks}}\\
+\cline{4-6}
+& & & \textbf{Subject 1} & \textbf{Subject 2} & \textbf{Subject 3}\\
+\hline
+\multicolumn{1}{|c|}{1} & \multicolumn{1}{c|}{4XX22XX001} & \multicolumn{1}{c|}{Name 1} & 90 & 80 & 70 \\
+\hline
+\multicolumn{1}{|c|}{2} & \multicolumn{1}{c|}{4XX22XX002} & \multicolumn{1}{c|}{Name 2} & 90 & 80 & 70 \\
+\hline
+\multicolumn{1}{|c|}{3} & \multicolumn{1}{c|}{4XX22XX003} & \multicolumn{1}{c|}{Name 3} & 90 & 80 & 70 \\
+\hline
+\end{tabular}
+\end{table}
+\end{document}
